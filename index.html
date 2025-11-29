@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduKita Matematika Kelas 12 SMA - Ringkasan Belajar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        :root {--primary:#6366f1;--secondary:#a855f7;--accent:#f7a855;--dark:#1e1b4b;--light:#f8fafc;}
+        body {background:linear-gradient(135deg,#f0f4ff 0%,#e0e7ff 100%);font-family:'Poppins',sans-serif;color:#1e293b;min-height:100vh;}
+        .hero {background:linear-gradient(rgba(30,27,75,0.88),rgba(99,102,241,0.85)),url('https://source.unsplash.com/random/1600x900/?mathematics,geometry,abstract,soft')center/cover no-repeat;color:white;padding:160px 20px;text-align:center;position:relative;overflow:hidden;}
+        .hero::before {content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:url('https://assets.codepen.io/7774959/math-pattern.svg') repeat;opacity:0.05;}
+        .hero h1 {font-weight:800;font-size:4.5rem;text-shadow:0 8px 25px rgba(0,0,0,0.3);}
+        .navbar {background:rgba(30,27,75,0.95)!important;backdrop-filter:blur(10px);box-shadow:0 8px 32px rgba(99,102,241,0.25);}
+        .bab-card {background:white;border-radius:20px;overflow:hidden;transition:all .4s ease;border:none;box-shadow:0 10px 30px rgba(99,102,241,0.15);margin-bottom:2rem;}
+        .bab-card:hover {transform:translateY(-10px);box-shadow:0 20px 40px rgba(99,102,241,0.25);}
+        .accordion-button {background:linear-gradient(135deg,var(--primary),var(--secondary));color:white;font-weight:600;font-size:1.3rem;padding:1.5rem;border:none;}
+        .accordion-button:not(.collapsed){background:linear-gradient(135deg,var(--secondary),#7c3aed);}
+        .rumus {background:linear-gradient(135deg,#e0e7ff,#f3e8ff);border-radius:16px;padding:20px;margin:15px 0;border-left:6px solid var(--primary);font-family:'Space Mono',monospace;font-size:1.15rem;box-shadow:0 6px 20px rgba(99,102,241,0.12);}
+        .bab-icon {font-size:2.5rem;margin-right:15px;opacity:0.9;}
+        .footer {background:var(--dark);color:#ddd6fe;padding:60px 0 40px;margin-top:100px;}
+        .btn-start {background:linear-gradient(135deg,#6366f1,#4f46e5);border:none;padding:16px 50px;font-size:1.4rem;font-weight:600;border-radius:50px;box-shadow:0 10px 30px rgba(99,102,241,0.4);transition:all .3s;}
+        .btn-start:hover {transform:translateY(-5px);box-shadow:0 20px 40px rgba(99,102,241,0.6);}
+    </style>
+</head>
+<body>
+
+<div class="hero" id="beranda">
+    <div class="container position-relative" style="z-index:1;">
+        <h1 class="display-2 display-md-1">MATEMATIKA<br>KELAS 12 SMA</h1>
+        <p class="lead fs-2 mt-4 opacity-95">Ringkasan Materi Padat • Rumus Lengkap • Mudah Dipahami</p>
+        <p class="fs-3 mt-3 opacity-90">Website sederhana ini dibuat untuk membantu kamu belajar Matematika dengan lebih nyaman</p>
+        <a href="#materi" class="btn btn-start btn-lg mt-5">MULAI BELAJAR <i class="bi bi-book-half ms-2"></i></a>
+    </div>
+</div>
+
+<div class="container my-5" id="materi">
+    <h2 class="text-center my-5 fw-bold display-4" style="color:var(--primary);">RINGKASAN MATEMATIKA KELAS 12 SMA</h2>
+
+    <div class="accordion" id="mathAccordion">
+
+        <!-- Bab Limit -->
+        <div class="bab-card"><div class="accordion-item border-0">
+            <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#limit"><i class="bi bi-infinity bab-icon"></i> Limit Fungsi</button></h2>
+            <div id="limit" class="accordion-collapse collapse show"><div class="accordion-body pt-4">
+                <div class="rumus">$$\lim_{x \to a} f(x) = L$$</div>
+                <div class="rumus">$$\lim_{x\to\infty} \frac{P(x)}{Q(x)} = \frac{a_n}{b_m}\ \text{(jika derajat sama)}$$</div>
+                <div class="rumus">Aturan L'Hôpital:<br>$$\lim_{x \to a} \frac{f(x)}{g(x)} = \lim_{x \to a} \frac{f'(x)}{g'(x)}\ \text{(bentuk }\frac{0}{0}\text{ atau }\frac{\infty}{\infty}\text{)}$$</div>
+                <div class="rumus">$$\lim_{x \to 0} \frac{\sin x}{x} = 1$$</div>
+                <div class="rumus">$$\lim_{x \to 0} (1 + x)^{\frac{1}{x}} = e$$</div>
+            </div></div>
+        </div></div>
+
+        <!-- Bab Turunan -->
+        <div class="bab-card"><div class="accordion-item border-0">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#turunan"><i class="bi bi-graph-up-arrow bab-icon"></i> Turunan & Aplikasi</button></h2>
+            <div id="turunan" class="accordion-collapse collapse"><div class="accordion-body">
+                <div class="rumus">$$(x^n)' = nx^{n-1},\quad (e^x)' = e^x,\quad (\ln x)' = \frac{1}{x},\quad (\sin x)' = \cos x$$</div>
+                <div class="rumus">Aturan rantai • produk • pembagian • turunan implisit</div>
+                <div class="rumus">Nilai ekstrem: $f'(c)=0$ dan uji tanda $f'(x)$ atau $f''(c)$</div>
+                <div class="rumus">Garis singgung: $y - f(a) = f'(a)(x - a)$</div>
+            </div></div>
+        </div></div>
+
+        <!-- Bab Integral -->
+        <div class="bab-card"><div class="accordion-item border-0">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#integral"><i class="bi bi-bar-chart-fill bab-icon"></i> Integral</button></h2>
+            <div id="integral" class="accordion-collapse collapse"><div class="accordion-body">
+                <div class="rumus">$$\int x^n\,dx = \frac{x^{n+1}}{n+1} + C\ (n \neq -1)$$</div>
+                <div class="rumus">$$\int \frac{1}{x}\,dx = \ln |x| + C$$</div>
+                <div class="rumus">Luas daerah: $$\left| \int_a^b [f(x) - g(x)]\,dx \right|$$</div>
+                <div class="rumus">Metode: substitusi • parsial • pecahan parsial • trigonometri</div>
+            </div></div>
+        </div></div>
+
+        <!-- Bab Matriks -->
+        <div class="bab-card"><div class="accordion-item border-0">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#matriks"><i class="bi bi-grid-3x3-gap-fill bab-icon"></i> Matriks & Transformasi</button></h2>
+            <div id="matriks" class="accordion-collapse collapse"><div class="accordion-body">
+                <div class="rumus">Invers 2×2:<br>$$\begin{pmatrix} a & b \\ c & d \end{pmatrix}^{-1} = \frac{1}{ad-bc} \begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$$</div>
+                <div class="rumus">Rotasi θ°: $$\begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}$$</div>
+            </div></div>
+        </div></div>
+
+        <!-- Bab Statistika & Peluang -->
+        <div class="bab-card"><div class="accordion-item border-0">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#stat"><i class="bi bi-pie-chart-fill bab-icon"></i> Statistika & Peluang</button></h2>
+            <div id="stat" class="accordion-collapse collapse"><div class="accordion-body">
+                <div class="rumus">Z-score: $$Z = \frac{X - \mu}{\sigma}$$</div>
+                <div class="rumus">Interval kepercayaan rata-rata (σ diketahui):<br>$$\bar{x} \pm z_{\alpha/2} \cdot \frac{\sigma}{\sqrt{n}}$$</div>
+                <div class="rumus">Distribusi normal & binomial • uji hipotesis z dan t</div>
+            </div></div>
+        </div></div>
+
+    </div>
+
+    <div class="text-center my-5 p-5 bg-white rounded-4 shadow-lg border border-primary border-3">
+        <h1 class="display-4 fw-bold" style="color:var(--primary);">Semangat Belajar Matematika!</h1>
+        <p class="fs-2 mt-4">Ringkasan ini dibuat supaya kamu lebih mudah memahami materi Kelas 12.<br>Semoga membantu proses belajarmu ya.</p>
+        <p class="fs-4 text-muted mt-4">Komala Fitri</p>
+    </div>
+</div>
+
+<div class="footer text-center">
+    <div class="container">
+        <h2 class="fw-bold mb-4">EduKita Matematika Kelas 12</h2>
+        <p class="fs-5 text-muted">Ringkasan sederhana untuk belajar yang nyaman • Komala Fitri</p>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
